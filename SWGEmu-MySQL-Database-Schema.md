@@ -1,8 +1,6 @@
 Citadel needs an existing SWGEmu MySQL database in order to function. Below is the current schema of the SWGEmu SQL database as of **4/9/2018**, for reference.
 
-If you are interested in contributing to the Citadel project, we recommend downloading our **Development Environment**, as it contains everything you will need to get started.
-
-If you would like work in your own development environment, keep in mind that in addition to any requirements for Citadel, you will also need a working SWGEmu Development environment so that you can ensure that both are working in unison.
+If you are interested in contributing to the Citadel project, keep in mind that in addition to any requirements for Citadel, you will also need a working SWGEmu Development environment so that you can ensure that both are working in unison.
 
 ```sql
 -- MySQL Administrator dump 1.4
@@ -3144,4 +3142,4 @@ INSERT INTO `swgemu`.`skills` VALUES  (887,'force_discipline_powers_mental_02','
  (974,'force_rank_dark_rank_03','force_rank_dark_rank_02','pyramid',0,0,0,0,0,0,0,'force_rank_dark_rank_02',' ','force_rank_xp',30000,50000,' ',0,' ',' ','forceRankedDark',' ',' ','force_power_dark=5,force_manipulation_dark=4,force_control_dark=2',' ',' ',0,0),
  (975,'force_rank_dark_rank_04','force_rank_dark_rank_03','pyramid',0,0,0,0,0,0,0,'force_rank_dark_rank_03',' ','force_rank_xp',40000,75000,' ',0,' ',' ','forceRankedDark',' ',' ','force_power_dark=5,force_manipulation_dark=4,force_control_dark=2',' ',' ',0,0),
  (976,'force_rank_dark_rank_05','force_rank_dark_rank_04','pyramid',0,1,0,0,0,0,0,'force_rank_dark_rank_04',' ','force_rank_xp',60000,100000,' ',0,' ',' ','forceRankedDark',' ',' ','force_power_dark=10,force_manipulation_dark=5,force_control_dark=3',' ',' ',0,0),
- (977,'force_rank_dark_rank_06','force_rank_dark_rank_05','pyramid',0,0,0,0,0,
+ (977,'force_rank_dark_rank_06','force_rank_dark_rank_05','pyramid',0,0,0,0
